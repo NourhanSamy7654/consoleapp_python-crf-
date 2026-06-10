@@ -91,6 +91,4 @@ After login, you can:
 - Phone number format validation
 - Environment variables stored in .env (excluded from version control)
 
-## License
 
-MIT License - See LICENSE file for details
